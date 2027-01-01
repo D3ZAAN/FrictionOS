@@ -1,0 +1,19 @@
+{
+  "name": "FrictionOS",
+  "short_name": "FrictionOS",
+  "description": "Calm daily tracker for moments of lost focus.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0B0C0F",
+  "background_color": "#0B0C0F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
